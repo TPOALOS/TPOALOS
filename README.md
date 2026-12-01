@@ -32,6 +32,7 @@ Testing a trading idea honestly, step by step:
 | Where does it die (cost, regime)? | [**costmap**](https://github.com/TPOALOS/toolbox/tree/main/finance/costmap) |
 | What did the fills really cost? | [**slipcheck**](https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck) |
 | How big can I trade? | [**ruinsim**](https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim) |
+| Is picking the best variant skill or luck? | [**walkforward**](https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward) |
 | What would pure luck have done? | [**strategy-graveyard**](https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard) |
 
 ## [toolbox](https://github.com/TPOALOS/toolbox): everything else
@@ -49,7 +50,7 @@ The smaller tools live together in one repository, one folder each, with their o
 | [**Web servers and e-mail**](https://github.com/TPOALOS/toolbox/tree/main/web) | [cookiecheck](https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck) · [dmarc-report](https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report) · [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) |
 | [**Untrusted files**](https://github.com/TPOALOS/toolbox/tree/main/files) | [csvguard](https://github.com/TPOALOS/toolbox/tree/main/files/csvguard) · [trojansrc](https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc) · [zipcheck](https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck) |
 | [**Developer hygiene**](https://github.com/TPOALOS/toolbox/tree/main/dev) | [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [npmscan](https://github.com/TPOALOS/toolbox/tree/main/dev/npmscan) · [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [signcheck](https://github.com/TPOALOS/toolbox/tree/main/dev/signcheck) |
-| [**Finance**](https://github.com/TPOALOS/toolbox/tree/main/finance) | [costmap](https://github.com/TPOALOS/toolbox/tree/main/finance/costmap) · [ohlcvlint](https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint) · [ruinsim](https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim) · [slipcheck](https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck) · [strategy-graveyard](https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard) |
+| [**Finance**](https://github.com/TPOALOS/toolbox/tree/main/finance) | [costmap](https://github.com/TPOALOS/toolbox/tree/main/finance/costmap) · [ohlcvlint](https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint) · [ruinsim](https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim) · [slipcheck](https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck) · [strategy-graveyard](https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard) · [walkforward](https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward) |
 
 ## How I build them
 
