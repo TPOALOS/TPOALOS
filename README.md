@@ -16,6 +16,7 @@ Security and quant tools in plain Python, macOS apps in plain Swift. No dependen
 
 ### macOS
 
+<img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/combo/docs/icon.png" width="28" align="absmiddle" alt=""> **[combo](https://github.com/TPOALOS/macos-custom-apps/tree/main/combo)** · all of them in one app\
 <img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/notchplay/docs/icon.png" width="28" align="absmiddle" alt=""> **[notchplay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay)** · the playing song around the notch\
 <img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/speaktype/docs/icon.png" width="28" align="absmiddle" alt=""> **[speaktype](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype)** · dictate into any app\
 <img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/clipshelf/docs/icon.png" width="28" align="absmiddle" alt=""> **[clipshelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf)** · the last things you copied\
