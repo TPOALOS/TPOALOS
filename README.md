@@ -59,8 +59,8 @@ The smaller tools live together in one repository, one folder each, with their o
   first, keeps a backup or writes a copy, and never deletes on its own.
 - **Honest about limits.** These are checks, not oracles: a clean result means "nothing found", never "proven safe", and the tools say so.
 - **Tested like it matters.** More than 2,000 tests across the tools, including hostile inputs (paths with `$(...)`, newlines in
-  file names, symlinks that point outside the folder, truncated archives). CI runs on Linux and macOS with actions pinned
-  to commit SHAs.
+  file names, symlinks that point outside the folder, truncated archives). CI runs on Linux for every push, with actions
+  pinned to commit SHAs.
 - **Private by construction.** No network access, no telemetry, no accounts. Tools that must look at a network (`certwatch`,
   `headercheck`, `portlens`) only ever talk to hosts you name.
 
