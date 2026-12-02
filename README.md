@@ -13,6 +13,7 @@ install, nothing to audit, nothing that phones home. They check, warn and report
 
 | | Project | What it does |
 |---|---|---|
+| 🕵️ | [**huntrange**](https://github.com/TPOALOS/huntrange) | Offline blue-team range: investigate made-up incidents, then write detection rules graded on days you have not seen |
 | 🛡️ | [**hostguard**](https://github.com/TPOALOS/hostguard) | Read-only hardening audit for Linux and macOS: 76 checks, a score, an HTML report and drift detection |
 | 🎯 | [**detectlite**](https://github.com/TPOALOS/detectlite) | Detection engineering: a Sigma-compatible rule engine for local logs with 42 tested rules mapped to MITRE ATT&CK |
 | 🔍 | [**backtestlint**](https://github.com/TPOALOS/backtestlint) | Does my backtest peek into the future? Look-ahead and data-leakage lint for Python backtests |
