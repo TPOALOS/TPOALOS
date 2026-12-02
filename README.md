@@ -1,6 +1,6 @@
 # TPOALOS
 
-Security and quant tools in plain Python. No dependencies, no telemetry.
+Security and quant tools in plain Python, macOS apps in plain Swift. No dependencies, no telemetry.
 
 ### Security
 
@@ -13,6 +13,13 @@ Security and quant tools in plain Python. No dependencies, no telemetry.
 **[backtestlint](https://github.com/TPOALOS/backtestlint)** · find look-ahead bias in backtest code\
 **[edgelab](https://github.com/TPOALOS/edgelab)** · test whether a trading edge is real\
 **[riskmetrics](https://github.com/TPOALOS/riskmetrics)** · tell a good Sharpe ratio from a lucky one
+
+### macOS
+
+**[notchplay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay)** · the playing song around the notch\
+**[speaktype](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype)** · dictate into any app\
+**[clipshelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf)** · the last things you copied\
+**[stayup](https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup)** · keep the Mac awake
 
 ### Everything else
 
