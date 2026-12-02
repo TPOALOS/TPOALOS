@@ -16,10 +16,10 @@ Security and quant tools in plain Python, macOS apps in plain Swift. No dependen
 
 ### macOS
 
-**[notchplay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay)** · the playing song around the notch\
-**[speaktype](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype)** · dictate into any app\
-**[clipshelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf)** · the last things you copied\
-**[stayup](https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup)** · keep the Mac awake
+<img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/notchplay/docs/icon.png" width="28" align="center" alt=""> **[notchplay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay)** · the playing song around the notch\
+<img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/speaktype/docs/icon.png" width="28" align="center" alt=""> **[speaktype](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype)** · dictate into any app\
+<img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/clipshelf/docs/icon.png" width="28" align="center" alt=""> **[clipshelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf)** · the last things you copied\
+<img src="https://raw.githubusercontent.com/TPOALOS/macos-custom-apps/main/stayup/docs/icon.png" width="28" align="center" alt=""> **[stayup](https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup)** · keep the Mac awake
 
 ### Everything else
 
